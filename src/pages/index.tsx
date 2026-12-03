@@ -59,7 +59,6 @@ export default function Home() {
         loaded={loaded}
       >
         <motion.div
-          data-centered-page
           className="text-[min(16vw,3.75rem)] sm:text-6xl md:text-7xl lg:text-8xl xl:text-8xl 2xl:text-8xl text-center whitespace-nowrap font-tisa_bold font-bold absolute top-1/2 left-1/2 dark:text-gray-400"
           initial={{ opacity: 0, x: "-50%", y: "-50%", translateY: -25 }}
           animate={{

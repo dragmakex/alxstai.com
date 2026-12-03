@@ -137,9 +137,6 @@ export default function Blog() {
                 transition={{ duration: 0.7 }}
               >
                 <h1 className="font-tisa_bold text-4xl md:text-5xl dark:text-gray-400">blog</h1>
-                <p className="mt-3 max-w-xl font-tisa text-black/70 dark:text-gray-500">
-                  short, tweet-like notes on what i build, read and where i end up.
-                </p>
               </motion.div>
 
               <div className="mt-10 mb-20">

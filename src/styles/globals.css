@@ -14,15 +14,45 @@
   }
 }
 
-@media (max-width: 1023px) {
-  /* Centered pages must also clear the expanded, in-flow mobile menu. */
-  [data-site-layout]:has(button[aria-expanded="true"]) [data-centered-page] {
-    position: relative;
-    top: auto;
-    left: auto;
-    transform: none !important;
-    translate: none;
-    margin: 2rem 0 3rem;
+@layer components {
+  /* Liquid glass: whatever lies behind (the video included) shows through
+     blurred and saturated, so text on top stays readable; a bright rim and a
+     soft inner glow give the pane its thickness. */
+  .glass {
+    --glass-tint: rgb(255 255 255 / .4);
+    --glass-sheen: rgb(255 255 255 / .28);
+    --glass-rim: rgb(255 255 255 / .8);
+    --glass-edge: rgb(255 255 255 / .4);
+    --glass-depth: rgb(0 0 0 / .14);
+    border: 1px solid var(--glass-edge);
+    background:
+      linear-gradient(135deg, var(--glass-sheen), transparent 40%, transparent 65%, var(--glass-sheen)),
+      var(--glass-tint);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    backdrop-filter: blur(22px) saturate(180%);
+    box-shadow:
+      inset 0 1px 1px var(--glass-rim),
+      inset 0 0 18px var(--glass-sheen),
+      0 10px 36px var(--glass-depth);
+  }
+
+  /* Text-heavy panes trade some transparency for contrast. */
+  .glass-dense {
+    --glass-tint: rgb(255 255 255 / .62);
+  }
+
+  /* A pane inside a pane: the outer one already blurs, so only the rim is drawn. */
+  .glass-inset {
+    border: 1px solid var(--glass-edge);
+    box-shadow: inset 0 1px 1px var(--glass-rim), 0 6px 20px var(--glass-depth);
+  }
+
+  .dark .glass {
+    --glass-tint: rgb(255 255 255 / .06);
+    --glass-sheen: rgb(255 255 255 / .05);
+    --glass-rim: rgb(255 255 255 / .3);
+    --glass-edge: rgb(255 255 255 / .14);
+    --glass-depth: rgb(0 0 0 / .6);
   }
 }
 
@@ -35,16 +65,18 @@
   }
 }
 
-/* "alex" breathes in the hover colours instead of only showing them on hover:
-   the gradient slides across the word and the whole thing brightens and dims.
+/* "alex" breathes: a light purple / pink / blue gradient slides across the word
+   while a glow swells and fades. Only light colours, and never dimmed, so the
+   word stays brighter than the video behind it; the thin dark shadow keeps it
+   apart from backgrounds that are light themselves (clouds, glass).
    Hover pushes it brighter; the animation sits on the parent so the two never
    fight over the same property. */
 @keyframes name-breathe {
   0%, 100% {
-    filter: brightness(0.78);
+    filter: brightness(1) drop-shadow(0 1px 2px rgb(0 0 0 / .45)) drop-shadow(0 0 0 rgb(216 180 254 / 0));
   }
   50% {
-    filter: brightness(1.15) drop-shadow(0 0 14px rgba(216, 180, 254, 0.5));
+    filter: brightness(1.08) drop-shadow(0 1px 2px rgb(0 0 0 / .45)) drop-shadow(0 0 18px rgb(216 180 254 / .8));
   }
 }
 
@@ -59,11 +91,12 @@
 
 .name-glow {
   display: inline-block;
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / .45));
   animation: name-breathe 5s ease-in-out infinite;
 }
 
 .name-glow-text {
-  background-image: linear-gradient(90deg, #d8b4fe, #f9a8d4, #818cf8, #f9a8d4, #d8b4fe);
+  background-image: linear-gradient(90deg, #d8b4fe, #f9a8d4, #fbcfe8, #bae6fd, #d8b4fe);
   background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;

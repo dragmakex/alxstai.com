@@ -1,7 +1,9 @@
 name: Refresh MyAnimeList
 on:
+  # GitHub runs scheduled jobs late and drops many of them: an hourly entry
+  # ran about twice a day, so ask more often than the data needs.
   schedule:
-    - cron: '43 * * * *'
+    - cron: '13,28,43,58 * * * *'
   workflow_dispatch:
 permissions:
   contents: write

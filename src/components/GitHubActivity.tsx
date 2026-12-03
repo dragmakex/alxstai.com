@@ -1,43 +1,16 @@
-import { useEffect, useState } from 'react';
 import snapshot from '../../public/data/github-activity.json';
 import { isGitHubActivity, type GitHubActivity as Activity } from '../data/githubActivity';
+import { useSnapshot } from '../hooks/useSnapshot';
 import GitHubHeatmap from './GitHubHeatmap';
 import { contributionOpacities } from './githubHover';
 import styles from '../styles/stats.module.css';
 
-const source = 'https://raw.githubusercontent.com/dragmakex/alxstai.com/main/public/data/github-activity.json';
+// The raw CDN can briefly serve an older copy than the one bundled at build time.
+const newest = (latest: unknown, current: Activity) =>
+  isGitHubActivity(latest) && Date.parse(latest.updatedAt) >= Date.parse(current.updatedAt) ? latest : current;
 
 export default function GitHubActivity() {
-  const [activity, setActivity] = useState<Activity>(snapshot);
-
-  useEffect(() => {
-    let stopped = false;
-    let request: AbortController | undefined;
-    const refresh = async () => {
-      request?.abort();
-      const current = new AbortController();
-      request = current;
-      const timeout = setTimeout(() => current.abort(), 15_000);
-      try {
-        const response = await fetch(source, { signal: current.signal, cache: 'no-store' });
-        if (!response.ok) throw new Error('Activity snapshot unavailable');
-        const latest: unknown = await response.json();
-        if (!isGitHubActivity(latest)) throw new Error('Invalid activity snapshot');
-        if (!stopped) setActivity(current => Date.parse(latest.updatedAt) >= Date.parse(current.updatedAt) ? latest : current);
-      } catch {
-        // Keep the last good calendar without displaying refresh diagnostics.
-      } finally {
-        clearTimeout(timeout);
-      }
-    };
-    void refresh();
-    const interval = setInterval(refresh, 3_600_000);
-    return () => {
-      stopped = true;
-      clearInterval(interval);
-      request?.abort();
-    };
-  }, []);
+  const activity = useSnapshot<Activity>('public/data/github-activity.json', snapshot, newest);
 
   return (
     <details open className={`${styles.section} ${styles.githubActivity}`}>

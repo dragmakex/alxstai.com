@@ -59,9 +59,9 @@ export default function About() {
         showVideo={true}
         loaded={loaded}
       >
-        <div data-centered-page className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center'>
+        <div className='absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center'>
               <motion.div
-                className={`inset-0 border-4 border-gray-600 dark:border-white flex items-center relative mx-auto rounded-full size-[min(64vw,17rem)] sm:size-[min(18rem,calc(100vh_-_7rem))] md:size-[min(20rem,calc(100vh_-_7rem))] lg:size-96 xl:size-[26rem] 2xl:size-[30rem] overflow-hidden dark:bg-gray-400 bg-black ${loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+                className={`glass p-2 sm:p-2.5 inset-0 flex items-center relative mx-auto rounded-full size-[min(64vw,17rem)] sm:size-[min(18rem,calc(100vh_-_7rem))] md:size-[min(20rem,calc(100vh_-_7rem))] lg:size-96 xl:size-[26rem] 2xl:size-[30rem] ${loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
                 initial={{ opacity: 0 }}
                 animate={loaded ? {
                   opacity: 1,
@@ -82,11 +82,13 @@ export default function About() {
                   rotateX: -5
                 }}
               >
-                  <StickyImage src={sticky_luffy} alt="alex" fill priority sizes="(max-width: 640px) 64vw, (max-width: 768px) 18rem, (max-width: 1024px) 20rem, (max-width: 1280px) 24rem, (max-width: 1536px) 26rem, 30rem" />
+                  <div className="relative size-full overflow-hidden rounded-full dark:bg-gray-400">
+                    <StickyImage src={sticky_luffy} alt="alex" fill priority sizes="(max-width: 640px) 64vw, (max-width: 768px) 18rem, (max-width: 1024px) 20rem, (max-width: 1280px) 24rem, (max-width: 1536px) 26rem, 30rem" />
+                  </div>
               </motion.div>
           
               <motion.div
-            className="flex flex-nowrap items-center justify-center gap-5 sm:gap-8 md:gap-12 lg:gap-16 xl:gap-20 mt-8"
+            className="glass rounded-full px-6 py-3 sm:px-8 flex flex-nowrap items-center justify-center gap-5 sm:gap-8 md:gap-12 lg:gap-16 xl:gap-20 mt-8"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: loaded ? 1 : 0, y: loaded ? 0 : 10 }}
             transition={{ duration: 0.7, delay: 0.6 }}

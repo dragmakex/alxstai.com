@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import StickyPageHead from '../components/StickyPageHead';
 import StickyLayout from '../components/StickyLayout';
-import ArrowLink from '../components/ui/ArrowLink';
 import { useVideoAndDarkMode } from '../hooks/useVideoAndDarkMode';
 import projects from '../data/projects.json';
 
@@ -65,9 +64,6 @@ export default function Projects() {
             transition={{ duration: 0.7 }}
           >
             <h1 className="font-tisa_bold text-4xl md:text-5xl dark:text-gray-400">projects</h1>
-            <p className="mt-3 max-w-xl font-tisa text-black/70 dark:text-gray-500">
-              things i build and ship. some are live products and some are just cool tools.
-            </p>
           </motion.div>
 
           <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 xl:gap-6">
@@ -81,7 +77,7 @@ export default function Projects() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: loaded ? 1 : 0, y: loaded ? 0 : 16 }}
                 transition={{ duration: 0.6, delay: 0.15 + index * 0.06 }}
-                className="group relative flex min-h-[11rem] flex-col overflow-hidden rounded-lg border-2 border-gray-400/40 bg-gray-300/70 p-6 backdrop-blur-md duration-300 hover:-translate-y-1 hover:border-gray-500 dark:border-gray-700/80 dark:bg-black/50 dark:hover:border-gray-500"
+                className="glass glass-dense group relative flex min-h-[11rem] flex-col overflow-hidden rounded-3xl p-6 duration-300 hover:-translate-y-1"
               >
                 <span className="absolute left-0 top-0 h-full w-[3px] bg-gradient-to-b from-purple-300 via-pink-300 to-indigo-400 opacity-0 duration-300 group-hover:opacity-100 dark:from-purple-400 dark:via-pink-400 dark:to-indigo-500" />
 
@@ -121,17 +117,6 @@ export default function Projects() {
               </motion.a>
             ))}
           </div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: loaded ? 1 : 0 }}
-            transition={{ duration: 0.7, delay: 0.7 }}
-            className="mt-10"
-          >
-            <ArrowLink href="https://github.com/dragmakex?tab=repositories" external>
-              everything else on github
-            </ArrowLink>
-          </motion.div>
         </div>
       </StickyLayout>
     </>

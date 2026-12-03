@@ -28,10 +28,9 @@ export default function Stats() {
         <div className={styles.page}>
           <header className={styles.header}>
             <h1 className="font-tisa_bold">stats</h1>
-            <p className="mt-3">some numbers, lots of side quests</p>
           </header>
 
-          <div className={styles.logbook}>
+          <div className={`${styles.logbook} glass glass-dense`}>
             <section className={styles.intro} aria-labelledby="adventure-title">
               <div className={styles.introCopy}>
                 <h2 id="adventure-title"><span className="name-glow"><span className="name-glow-text">building</span></span> things.<br />following my own <span className="name-glow"><span className="name-glow-text">path</span></span>.</h2>
@@ -45,7 +44,7 @@ export default function Stats() {
                 <div><dt>hackathon awards</dt><dd>{stats.hackathons.length}</dd></div>
                 <div><dt>worth of bugs found</dt><dd>$25k</dd></div>
                 <div><dt>countries explored</dt><dd>{visited.size}</dd></div>
-                <div><dt>countries called home</dt><dd>{lived.size}</dd></div>
+                <div><dt>countries lived in</dt><dd>{lived.size}</dd></div>
               </dl>
             </section>
 
@@ -86,7 +85,7 @@ export default function Stats() {
                     ))}
                   </ol>
                 </div>
-                <article className={styles.gameAward}>
+                <article className={`${styles.gameAward} glass-inset`}>
                   <span className={styles.year}>ETH Game Lab · 2026</span>
                   <h3>Soot &amp; Steel</h3>
                   <dl>
@@ -158,7 +157,7 @@ export default function Stats() {
                   <span><i className={styles.livedDot} />lived here</span>
                 </figcaption>
               </figure>
-              <div className={styles.homeCountries}><span>called home</span><p>{stats.countries.filter(country => country.lived).map(country => country.name).join(' · ')}</p></div>
+              <div className={styles.homeCountries}><span>lived in</span><p>{stats.countries.filter(country => country.lived).map(country => country.name).join(' · ')}</p></div>
               <details className={styles.countryList}>
                 <summary>all {visited.size} countries explored</summary>
                 <ul>{stats.countries.map(country => <li key={country.code}>{country.name}</li>)}</ul>

@@ -1,8 +1,10 @@
 name: Refresh GitHub activity
 
 on:
+  # GitHub runs scheduled jobs late and drops many of them: an hourly entry
+  # ran about twice a day, so ask more often than the data needs.
   schedule:
-    - cron: '17 * * * *'
+    - cron: '2,17,32,47 * * * *'
   workflow_dispatch:
 
 permissions:

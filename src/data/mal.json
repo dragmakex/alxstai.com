@@ -1,6 +1,6 @@
 {
   "hours": {
-    "anime": 2107,
+    "anime": 2110,
     "manga": 480
   },
   "favorites": [
@@ -207,6 +207,11 @@
   ],
   "activity": [
     {
+      "title": "Akira",
+      "url": "https://myanimelist.net/anime/47/Akira",
+      "status": "Completed 1 /1 · Scored 6"
+    },
+    {
       "title": "Paprika",
       "url": "https://myanimelist.net/anime/1943/Paprika",
       "status": "Completed 1 /1 · Scored 8"
@@ -214,11 +219,6 @@
     {
       "title": "Kusuriya no Hitorigoto",
       "url": "https://myanimelist.net/anime/54492/Kusuriya_no_Hitorigoto",
-      "status": "Plan to Watch · Scored -"
-    },
-    {
-      "title": "Ashita no Joe",
-      "url": "https://myanimelist.net/anime/2402/Ashita_no_Joe",
       "status": "Plan to Watch · Scored -"
     },
     {

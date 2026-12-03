@@ -48,6 +48,18 @@
     },
     {
       "kind": "character",
+      "title": "Rocks D., Xebec",
+      "url": "https://myanimelist.net/character/191297/Xebec_Rocks_D",
+      "image": "https://cdn.myanimelist.net/r/140x220/images/characters/6/619345.jpg?s=1e5219d06b526c4ad6361e6e04cb1e78"
+    },
+    {
+      "kind": "character",
+      "title": "Zeppeli, Gyro",
+      "url": "https://myanimelist.net/character/11772/Gyro_Zeppeli",
+      "image": "https://cdn.myanimelist.net/r/140x220/images/characters/13/311885.jpg?s=a7bb12de937772ad0c8670b121ae4aee"
+    },
+    {
+      "kind": "character",
       "title": "Monkey D., Luffy",
       "url": "https://myanimelist.net/character/40/Luffy_Monkey_D",
       "image": "https://cdn.myanimelist.net/r/140x220/images/characters/9/310307.jpg?s=d10cc158dc281afac6b67d32b94d3831"
@@ -81,12 +93,6 @@
       "title": "Joestar, Joseph",
       "url": "https://myanimelist.net/character/6356/Joseph_Joestar",
       "image": "https://cdn.myanimelist.net/r/140x220/images/characters/7/316615.jpg?s=ff918aebcb86a592c743faff87069e4b"
-    },
-    {
-      "kind": "character",
-      "title": "Brando, Dio",
-      "url": "https://myanimelist.net/character/4004/Dio_Brando",
-      "image": "https://cdn.myanimelist.net/r/140x220/images/characters/8/330539.jpg?s=a147f1294a58fcb4bcb6fef68bb93488"
     }
   ],
   "watching": [

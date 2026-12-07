@@ -13,12 +13,8 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        burtons: 'burtons',
         tisa: 'tisa',
-        tisa_bold: 'tisa_bold',
-        op: 'op',
-        oswald: 'oswald',
-        oswald_bold: 'oswald_bold'
+        tisa_bold: 'tisa_bold'
       }
     },
   },

@@ -2,6 +2,7 @@ import snapshot from '../../public/data/github-activity.json';
 import { isGitHubActivity, type GitHubActivity as Activity } from '../data/githubActivity';
 import { useSnapshot } from '../hooks/useSnapshot';
 import GitHubHeatmap from './GitHubHeatmap';
+import ArrowLink from './ui/ArrowLink';
 import { contributionOpacities } from './githubHover';
 import styles from '../styles/stats.module.css';
 
@@ -27,7 +28,7 @@ export default function GitHubActivity() {
         <span>more</span>
       </div>
       <div className={styles.githubFooter}>
-        <a href="https://github.com/dragmakex" target="_blank" rel="noopener noreferrer">github.com/dragmakex <span aria-hidden="true">↗</span></a>
+        <ArrowLink external href="https://github.com/dragmakex">github.com/dragmakex</ArrowLink>
       </div>
     </details>
   );

@@ -6,6 +6,8 @@
      any gap under the fixed video is the page colour, never white. */
   body {
     background-color: #d1d5db;
+    /* Tisa is the site's only typeface. */
+    font-family: tisa, serif;
   }
 
   a:focus-visible,
@@ -117,16 +119,7 @@
   }
   .name-glow-text {
     background-position: 50% 50%;
-  }}
-
-@font-face {
-  font-family: "op";
-  src: url("../../public/fonts/OP.ttf");
-}
-
-@font-face {
-  font-family: "burtons";
-  src: url("../../public/fonts/Burtons.otf"); 
+  }
 }
 
 @font-face {
@@ -137,13 +130,4 @@
 @font-face {
   font-family: "tisa_bold";
   src: url("../../public/fonts/Tisa-Bold.ttf");
-}
-@font-face {
-  font-family: "oswald";
-  src: url("../../public/fonts/Oswald.ttf");
-}
-
-@font-face {
-  font-family: "oswald_bold";
-  src: url("../../public/fonts/Oswald-Bold.ttf");
 }

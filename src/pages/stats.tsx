@@ -103,7 +103,7 @@ export default function Stats() {
                     referrerPolicy="strict-origin-when-cross-origin"
                     allowFullScreen
                   />
-                  <a className={styles.videoLink} href="https://www.youtube.com/watch?v=7cGiY-7hZrk" target="_blank" rel="noopener noreferrer">watch on YouTube <span aria-hidden="true">↗</span></a>
+                  <ArrowLink external className={styles.videoLink} href="https://www.youtube.com/watch?v=7cGiY-7hZrk">watch on YouTube</ArrowLink>
                 </article>
               </div>
             </details>
@@ -127,7 +127,7 @@ export default function Stats() {
                   <span className={styles.reportYears}>2025 + 2026</span>
                   <h3>Crypto Valley<br />Top 50</h3>
                   <p>Authored the Crypto Valley Top 50 Ecosystem Reports.</p>
-                  <a href="https://www.cvvc.com/insights" target="_blank" rel="noopener noreferrer">explore the reports <span aria-hidden="true">↗</span></a>
+                  <ArrowLink external href="https://www.cvvc.com/insights">explore the reports</ArrowLink>
                 </article>
               </div>
             </details>
@@ -176,7 +176,7 @@ export default function Stats() {
               </details>
               <details open className={styles.communities}>
                 <summary><h2>better with a crew</h2></summary>
-                <div className={styles.communityItem}><span className={styles.communityNumber}>02</span><div><h3>communities in Zurich</h3><p>Helped build as a core contributor.</p><p><a href="https://zurich3.space/" target="_blank" rel="noopener noreferrer">zurich3.space ↗</a><br /><a href="https://swissdao.space/" target="_blank" rel="noopener noreferrer">swissdao.space ↗</a></p></div></div>
+                <div className={styles.communityItem}><span className={styles.communityNumber}>02</span><div><h3>communities in Zurich</h3><p>Helped build as a core contributor.</p><p><ArrowLink external href="https://zurich3.space/">zurich3.space</ArrowLink><br /><ArrowLink external href="https://swissdao.space/">swissdao.space</ArrowLink></p></div></div>
                 <div className={styles.communityItem}><span className={styles.communityNumber}>00</span><div><h3>Trajectory · cohort 0</h3><p>ETH Entrepreneur Club’s founder programme.</p></div></div>
                 <div className={styles.communityItem}><span className={styles.communityNumber}>2×</span><div><h3>START Foundation</h3><p>Hacker house participant.</p></div></div>
               </details>

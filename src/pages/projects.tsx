@@ -110,7 +110,7 @@ export default function Projects() {
                 </p>
 
                 <div className="mt-auto flex items-end justify-between gap-4 pt-5">
-                  <span className="font-oswald text-[11px] uppercase tracking-[0.18em] text-black/50 dark:text-gray-500">
+                  <span className="font-tisa text-[11px] uppercase tracking-[0.18em] text-black/50 dark:text-gray-500">
                     {project.tags.join(' · ')}
                   </span>
                 </div>

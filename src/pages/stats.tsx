@@ -175,7 +175,7 @@ export default function Stats() {
                 ))}</ul>
               </details>
               <details open className={styles.communities}>
-                <summary><h2>better with a crew</h2></summary>
+                <summary><h2>my crew</h2></summary>
                 <div className={styles.communityItem}><span className={styles.communityNumber}>02</span><div><h3>communities in Zurich</h3><p>Helped build as a core contributor.</p><p><ArrowLink external href="https://zurich3.space/">zurich3.space</ArrowLink><br /><ArrowLink external href="https://swissdao.space/">swissdao.space</ArrowLink></p></div></div>
                 <div className={styles.communityItem}><span className={styles.communityNumber}>00</span><div><h3>Trajectory · cohort 0</h3><p>ETH Entrepreneur Club’s founder programme.</p></div></div>
                 <div className={styles.communityItem}><span className={styles.communityNumber}>2×</span><div><h3>START Foundation</h3><p>Hacker house participant.</p></div></div>

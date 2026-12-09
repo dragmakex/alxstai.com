@@ -68,6 +68,7 @@
     { "name": "Student Project House, ETH Zurich", "href": "https://sph.ethz.ch/", "logo": "student-project-house.svg" },
     { "name": "VIS, ETH Zurich", "href": "https://vis.ethz.ch/", "logo": "vis.svg" },
     { "name": "Hack Club", "href": "https://hackclub.com/", "logo": "hack-club.svg" },
-    { "name": "ETH Information Security and Cryptography", "href": "https://crypto.ethz.ch/", "logo": "eth-crypto.svg" }
+    { "name": "ETH Information Security and Cryptography", "href": "https://crypto.ethz.ch/", "logo": "eth-crypto.svg" },
+    { "name": "Federal Statistical Office (BFS)", "href": "https://www.bfs.admin.ch/de/", "logo": "bfs.svg" }
   ]
 }

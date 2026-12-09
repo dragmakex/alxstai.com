@@ -155,9 +155,9 @@
 :global(.dark) .page { --ink: #d1d5db; --muted: #9ca3af; --line: #374151; --surface: #1f2937; }
 :global(.dark) .track img { filter: brightness(0) invert(1) opacity(.7); }
 :global(.dark) .track a:hover img, :global(.dark) .track a:focus-visible img { filter: brightness(0) invert(1); }
-/* Preserve light lettering inside filled wordmarks and the EU flag. */
-.track a img:is([src$='hack-club.svg'], [src$='european-union.svg']) { filter: grayscale(1); opacity: .8; }
-:global(.dark) .track a img:is([src$='hack-club.svg'], [src$='european-union.svg']) { filter: grayscale(1) invert(1); }
+/* Preserve light lettering inside filled wordmarks, the EU flag, and the Swiss cross. */
+.track a img:is([src$='hack-club.svg'], [src$='european-union.svg'], [src$='bfs.svg']) { filter: grayscale(1); opacity: .8; }
+:global(.dark) .track a img:is([src$='hack-club.svg'], [src$='european-union.svg'], [src$='bfs.svg']) { filter: grayscale(1) invert(1); }
 @keyframes sail { to { transform: translateX(-50%); } }
 @keyframes drift { to { transform: translateY(-50%); } }
 @media (min-width: 768px) {

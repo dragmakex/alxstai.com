@@ -26,6 +26,7 @@ Logos are stored locally so the banner does not depend on a third-party logo API
 | VIS | Inline VIS wordmark SVG at https://vis.ethz.ch/ |
 | ETH Cryptography | https://crypto.ethz.ch/assets/images/eth.svg with the group name used in its website header |
 | Hack Club | https://hackclub.com/assets/hackClubLogoRed.svg |
+| Federal Statistical Office (BFS) | Shield from https://www.bfs.admin.ch/images/swiss-logo-flag.svg; "Bundesamt für Statistik BFS" set in the site's Noto Sans (https://www.bfs.admin.ch/_nuxt/NotoSans-Regular.BWwJy672.ttf) and converted to paths |
 
 ## World map
 

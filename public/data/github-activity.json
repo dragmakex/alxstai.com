@@ -1,10 +1,143 @@
 {
   "username": "dragmakex",
-  "year": 2026,
-  "updatedAt": "2026-12-11T19:57:50.555Z",
-  "totalContributions": 1885,
+  "from": "2025-12-11",
+  "to": "2026-12-11",
+  "updatedAt": "2026-12-11T20:08:18.309Z",
+  "totalContributions": 1976,
   "weeks": [
     [
+      {
+        "date": "2025-12-11",
+        "weekday": 4,
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2025-12-12",
+        "weekday": 5,
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2025-12-13",
+        "weekday": 6,
+        "count": 2,
+        "level": 1
+      }
+    ],
+    [
+      {
+        "date": "2025-12-14",
+        "weekday": 0,
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2025-12-15",
+        "weekday": 1,
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-16",
+        "weekday": 2,
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-17",
+        "weekday": 3,
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2025-12-18",
+        "weekday": 4,
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2025-12-19",
+        "weekday": 5,
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2025-12-20",
+        "weekday": 6,
+        "count": 5,
+        "level": 1
+      }
+    ],
+    [
+      {
+        "date": "2025-12-21",
+        "weekday": 0,
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2025-12-22",
+        "weekday": 1,
+        "count": 14,
+        "level": 2
+      },
+      {
+        "date": "2025-12-23",
+        "weekday": 2,
+        "count": 27,
+        "level": 3
+      },
+      {
+        "date": "2025-12-24",
+        "weekday": 3,
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-25",
+        "weekday": 4,
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-26",
+        "weekday": 5,
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-27",
+        "weekday": 6,
+        "count": 0,
+        "level": 0
+      }
+    ],
+    [
+      {
+        "date": "2025-12-28",
+        "weekday": 0,
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-29",
+        "weekday": 1,
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-30",
+        "weekday": 2,
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-31",
+        "weekday": 3,
+        "count": 0,
+        "level": 0
+      },
       {
         "date": "2026-01-01",
         "weekday": 4,
@@ -2170,134 +2303,8 @@
       {
         "date": "2026-12-11",
         "weekday": 5,
-        "count": 63,
+        "count": 64,
         "level": 4
-      },
-      {
-        "date": "2026-12-12",
-        "weekday": 6,
-        "count": 0,
-        "level": 0
-      }
-    ],
-    [
-      {
-        "date": "2026-12-13",
-        "weekday": 0,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-14",
-        "weekday": 1,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-15",
-        "weekday": 2,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-16",
-        "weekday": 3,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-17",
-        "weekday": 4,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-18",
-        "weekday": 5,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-19",
-        "weekday": 6,
-        "count": 0,
-        "level": 0
-      }
-    ],
-    [
-      {
-        "date": "2026-12-20",
-        "weekday": 0,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-21",
-        "weekday": 1,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-22",
-        "weekday": 2,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-23",
-        "weekday": 3,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-24",
-        "weekday": 4,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-25",
-        "weekday": 5,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-26",
-        "weekday": 6,
-        "count": 0,
-        "level": 0
-      }
-    ],
-    [
-      {
-        "date": "2026-12-27",
-        "weekday": 0,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-28",
-        "weekday": 1,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-29",
-        "weekday": 2,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-30",
-        "weekday": 3,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2026-12-31",
-        "weekday": 4,
-        "count": 0,
-        "level": 0
       }
     ]
   ]

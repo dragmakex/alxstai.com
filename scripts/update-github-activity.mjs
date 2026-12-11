@@ -18,7 +18,8 @@ const query = `query Activity($from: DateTime!, $to: DateTime!) {
 
 export async function fetchActivity(token, now = new Date()) {
   if (!token) throw new Error('GITHUB_TOKEN is required to fetch GitHub activity');
-  const year = now.getUTCFullYear();
+  const from = new Date(now);
+  from.setUTCFullYear(from.getUTCFullYear() - 1);
   const response = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     headers: {
@@ -26,7 +27,7 @@ export async function fetchActivity(token, now = new Date()) {
       'Content-Type': 'application/json',
       'User-Agent': 'alxstai-portfolio-stats',
     },
-    body: JSON.stringify({ query, variables: { from: `${year}-01-01T00:00:00Z`, to: `${year}-12-31T23:59:59Z` } }),
+    body: JSON.stringify({ query, variables: { from: from.toISOString(), to: now.toISOString() } }),
     signal: AbortSignal.timeout(20_000),
   });
   if (!response.ok) throw new Error(`GitHub API returned HTTP ${response.status}`);
@@ -38,7 +39,8 @@ export async function fetchActivity(token, now = new Date()) {
   if (!Array.isArray(calendar?.weeks)) throw new Error('GitHub returned no contribution calendar');
   const snapshot = {
     username: viewer.login,
-    year,
+    from: from.toISOString().slice(0, 10),
+    to: now.toISOString().slice(0, 10),
     updatedAt: now.toISOString(),
     totalContributions: calendar.totalContributions,
     weeks: calendar.weeks.map(week => week.contributionDays?.map(day => ({
@@ -74,7 +76,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
     const snapshot = await fetchActivity(process.env.GITHUB_TOKEN);
     const destination = fileURLToPath(new URL('../public/data/github-activity.json', import.meta.url));
     const changed = saveActivity(snapshot, destination);
-    console.log(changed ? `Saved ${snapshot.totalContributions} contributions for ${snapshot.year}` : 'GitHub activity is unchanged');
+    console.log(changed ? `Saved ${snapshot.totalContributions} contributions for the last 12 months` : 'GitHub activity is unchanged');
   } catch (error) {
     console.error('GitHub activity update failed:', error instanceof Error ? error.message : 'Unknown error');
     process.exitCode = 1;

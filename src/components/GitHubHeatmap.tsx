@@ -110,8 +110,8 @@ export default function GitHubHeatmap({ activity }: { activity: GitHubActivity }
 
   return (
     <>
-      <div className={styles.heatmapScroll} tabIndex={0} role="region" aria-label={`GitHub contribution calendar for ${activity.year}. Scroll horizontally to see the full year.`}>
-        <svg ref={svgRef} className={styles.heatmap} viewBox={`0 0 ${width} 136`} role="img" aria-label={`${activity.totalContributions.toLocaleString('en')} GitHub contributions in ${activity.year}; one square per day`}>
+      <div className={styles.heatmapScroll} tabIndex={0} role="region" aria-label="GitHub contribution calendar for the last 12 months. Scroll horizontally to see the full period.">
+        <svg ref={svgRef} className={styles.heatmap} viewBox={`0 0 ${width} 136`} role="img" aria-label={`${activity.totalContributions.toLocaleString('en')} GitHub contributions in the last 12 months; one square per day`}>
           {activity.weeks.map((week, column) => week.filter(day => day.date.endsWith('-01')).map(day => (
             <text key={day.date} x={column * 16} y="11">{month.format(new Date(`${day.date}T00:00:00Z`))}</text>
           )))}

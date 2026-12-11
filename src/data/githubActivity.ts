@@ -7,7 +7,8 @@ export type GitHubDay = {
 
 export type GitHubActivity = {
   username: string;
-  year: number;
+  from: string;
+  to: string;
   updatedAt: string;
   totalContributions: number;
   weeks: GitHubDay[][];
@@ -23,13 +24,17 @@ function isCount(value: unknown): value is number {
 
 export function isGitHubActivity(value: unknown): value is GitHubActivity {
   if (!isRecord(value) || value.username !== 'dragmakex') return false;
-  if (!isCount(value.year) || value.year < 2008 || value.year > 9999) return false;
+  if (typeof value.from !== 'string' || typeof value.to !== 'string') return false;
+  const first = Date.parse(`${value.from}T00:00:00Z`);
+  const last = Date.parse(`${value.to}T00:00:00Z`);
+  if (!Number.isFinite(first) || !Number.isFinite(last)) return false;
+  if (new Date(first).toISOString().slice(0, 10) !== value.from || new Date(last).toISOString().slice(0, 10) !== value.to) return false;
   if (typeof value.updatedAt !== 'string' || !Number.isFinite(Date.parse(value.updatedAt))) return false;
   if (!isCount(value.totalContributions)) return false;
   if (!Array.isArray(value.weeks) || value.weeks.length < 53 || value.weeks.length > 54) return false;
 
-  const first = Date.UTC(value.year, 0, 1);
-  const expectedDays = (Date.UTC(value.year + 1, 0, 1) - first) / 86_400_000;
+  const expectedDays = (last - first) / 86_400_000 + 1;
+  if (expectedDays < 365 || expectedDays > 367) return false;
   const firstWeekday = new Date(first).getUTCDay();
   let index = 0;
   let total = 0;

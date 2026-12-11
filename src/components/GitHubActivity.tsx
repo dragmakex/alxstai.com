@@ -16,7 +16,7 @@ export default function GitHubActivity() {
     <details open className={`${styles.section} ${styles.githubActivity}`}>
       <summary><h2 id="github-activity-title">GitHub activity</h2></summary>
       <p className={styles.githubTotals}>
-        <strong>{activity.totalContributions.toLocaleString('en')}</strong> contributions in {activity.year}
+        <strong>{activity.totalContributions.toLocaleString('en')}</strong> public commits in {activity.year}
       </p>
       <GitHubHeatmap activity={activity} />
       <div className={styles.githubLegend} aria-label="Contribution intensity, from less to more">

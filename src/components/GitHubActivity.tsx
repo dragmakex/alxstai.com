@@ -19,7 +19,7 @@ export default function GitHubActivity() {
         <strong>{activity.totalContributions.toLocaleString('en')}</strong> public commits
       </p>
       <GitHubHeatmap activity={activity} />
-      <div className={styles.githubLegend} aria-label="Contribution intensity, from less to more">
+      <div className={styles.githubLegend} aria-label="Public commit intensity, from less to more">
         <span>less</span>
         <svg width="88" height="12" viewBox="0 0 88 12" aria-hidden="true">
           {[0, 1, 2, 3, 4].map(level => <rect key={level} x={level * 19} width="12" height="12" rx="2" opacity={contributionOpacities[level]} data-level={level} />)}

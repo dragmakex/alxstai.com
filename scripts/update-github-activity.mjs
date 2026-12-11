@@ -5,7 +5,8 @@ import { isGitHubActivity } from '../src/data/githubActivity.ts';
 
 const levels = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE'];
 const query = `query Activity($from: DateTime!, $to: DateTime!) {
-  user(login: "dragmakex") {
+  viewer {
+    login
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         totalContributions
@@ -31,11 +32,12 @@ export async function fetchActivity(token, now = new Date()) {
   if (!response.ok) throw new Error(`GitHub API returned HTTP ${response.status}`);
   const result = await response.json();
   if (result.errors?.length) throw new Error('GitHub GraphQL returned errors; check token permissions');
-  const collection = result.data?.user?.contributionsCollection;
+  const viewer = result.data?.viewer;
+  const collection = viewer?.contributionsCollection;
   const calendar = collection?.contributionCalendar;
   if (!Array.isArray(calendar?.weeks)) throw new Error('GitHub returned no contribution calendar');
   const snapshot = {
-    username: 'dragmakex',
+    username: viewer.login,
     year,
     updatedAt: now.toISOString(),
     totalContributions: calendar.totalContributions,

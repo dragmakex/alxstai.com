@@ -26,7 +26,7 @@ jobs:
       - name: Fetch contribution calendar
         run: bun run update:github
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
       - name: Commit changed activity only
         run: |
           git add public/data/github-activity.json

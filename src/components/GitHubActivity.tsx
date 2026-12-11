@@ -6,12 +6,11 @@ import ArrowLink from './ui/ArrowLink';
 import { contributionOpacities } from './githubHover';
 import styles from '../styles/stats.module.css';
 
-// The raw CDN can briefly serve an older copy than the one bundled at build time.
 const newest = (latest: unknown, current: Activity) =>
   isGitHubActivity(latest) && Date.parse(latest.updatedAt) >= Date.parse(current.updatedAt) ? latest : current;
 
 export default function GitHubActivity() {
-  const activity = useSnapshot<Activity>('public/data/github-activity.json', snapshot, newest);
+  const activity = useSnapshot<Activity>('/api/github-activity', snapshot, newest);
 
   return (
     <details open className={`${styles.section} ${styles.githubActivity}`}>

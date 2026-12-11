@@ -3,9 +3,9 @@ import { useEffect, useState } from 'react';
 const repository = 'https://raw.githubusercontent.com/dragmakex/alxstai.com/main/';
 
 /**
- * Starts from the snapshot bundled at build time, then swaps in the copy the
- * refresh workflow last committed, so new data shows without a redeploy.
- * `pick` must be stable: it decides whether the fetched copy replaces the current one.
+ * Starts from the bundled snapshot, then swaps in newer same-origin API data
+ * or the latest repository snapshot. `pick` must be stable: it decides whether
+ * the fetched copy replaces the current one.
  */
 export function useSnapshot<T>(path: string, bundled: T, pick: (latest: unknown, current: T) => T) {
   const [snapshot, setSnapshot] = useState(bundled);
@@ -19,7 +19,8 @@ export function useSnapshot<T>(path: string, bundled: T, pick: (latest: unknown,
       request = current;
       const timeout = setTimeout(() => current.abort(), 15_000);
       try {
-        const response = await fetch(repository + path, { signal: current.signal, cache: 'no-store' });
+        const source = path.startsWith('/') ? path : repository + path;
+        const response = await fetch(source, { signal: current.signal, cache: 'no-store' });
         if (!response.ok) throw new Error('Snapshot unavailable');
         const latest: unknown = await response.json();
         if (!stopped) setSnapshot(current => pick(latest, current));

@@ -1,11 +1,13 @@
 import { AiFillGithub } from 'react-icons/ai';
 import { FaXTwitter, FaLinkedin } from "react-icons/fa6";
 import { MdCastle } from "react-icons/md";
+import { SiKofi } from "react-icons/si";
 
 const GithubIcon = AiFillGithub as unknown as React.ComponentType<{ className?: string }>;
 const FarcasterIcon = MdCastle as unknown as React.ComponentType<{ className?: string }>;
 const XIcon = FaXTwitter as unknown as React.ComponentType<{ className?: string }>;
 const LinkedinIcon = FaLinkedin as unknown as React.ComponentType<{ className?: string }>;
+const KofiIcon = SiKofi as unknown as React.ComponentType<{ className?: string }>;
 import sticky_luffy from "../../public/images/sticky_luffy.png";
 import StickyImage from '../components/ui/StickyImage';
 import { useState, useEffect } from 'react';
@@ -24,7 +26,8 @@ const personStructuredData = {
     "https://x.com/alxstai",
     "https://warpcast.com/alxstai",
     "https://trajectory-ec.ch/",
-    "https://www.linkedin.com/in/alxstai/"
+    "https://www.linkedin.com/in/alxstai/",
+    "https://ko-fi.com/godsticky"
   ],
   jobTitle: "Founder",
   description: "AI x blockchain builder and researcher"
@@ -88,7 +91,7 @@ export default function About() {
               </motion.div>
           
               <motion.div
-            className="glass rounded-full px-6 py-3 sm:px-8 flex flex-nowrap items-center justify-center gap-5 sm:gap-8 md:gap-12 lg:gap-16 xl:gap-20 mt-8"
+            className="glass rounded-full px-6 py-3 sm:px-8 flex flex-nowrap items-center justify-center gap-4 sm:gap-8 md:gap-12 lg:gap-16 xl:gap-20 mt-8"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: loaded ? 1 : 0, y: loaded ? 0 : 10 }}
             transition={{ duration: 0.7, delay: 0.6 }}
@@ -128,6 +131,15 @@ export default function About() {
                     className='text-gray-900 dark:text-gray-400 hover:text-white active:text-white dark:hover:text-white dark:active:text-white duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-300 dark:focus-visible:ring-offset-black rounded'
                   >
                     <LinkedinIcon className='w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 lg:w-14 lg:h-14 xl:w-16 xl:h-16' />
+                  </a>
+                  <a
+                    href="https://ko-fi.com/godsticky"
+                    target='_blank'
+                    rel="noopener noreferrer"
+                    aria-label='Support alex on Ko-fi'
+                    className='text-gray-900 dark:text-gray-400 hover:text-white active:text-white dark:hover:text-white dark:active:text-white duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-300 dark:focus-visible:ring-offset-black rounded'
+                  >
+                    <KofiIcon className='w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 lg:w-14 lg:h-14 xl:w-16 xl:h-16' />
                   </a>
               </motion.div>
         </div>

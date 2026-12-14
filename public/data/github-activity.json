@@ -1,24 +1,10 @@
 {
   "username": "dragmakex",
-  "from": "2025-12-12",
-  "to": "2026-12-12",
-  "updatedAt": "2026-12-12T11:25:00.851Z",
-  "totalContributions": 1978,
+  "from": "2025-12-14",
+  "to": "2026-12-14",
+  "updatedAt": "2026-12-14T07:14:24.167Z",
+  "totalContributions": 2009,
   "weeks": [
-    [
-      {
-        "date": "2025-12-12",
-        "weekday": 5,
-        "count": 3,
-        "level": 1
-      },
-      {
-        "date": "2025-12-13",
-        "weekday": 6,
-        "count": 2,
-        "level": 1
-      }
-    ],
     [
       {
         "date": "2025-12-14",
@@ -2303,8 +2289,22 @@
       {
         "date": "2026-12-12",
         "weekday": 6,
-        "count": 2,
-        "level": 1
+        "count": 17,
+        "level": 2
+      }
+    ],
+    [
+      {
+        "date": "2026-12-13",
+        "weekday": 0,
+        "count": 21,
+        "level": 2
+      },
+      {
+        "date": "2026-12-14",
+        "weekday": 1,
+        "count": 0,
+        "level": 0
       }
     ]
   ]

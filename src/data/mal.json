@@ -1,7 +1,7 @@
 {
   "hours": {
-    "anime": 2110,
-    "manga": 480
+    "anime": 2119,
+    "manga": 490
   },
   "favorites": [
     {
@@ -163,6 +163,12 @@
       "total": 1
     },
     {
+      "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen",
+      "url": "https://myanimelist.net/anime/55813/Mashle__Shinkakusha_Kouho_Senbatsu_Shiken-hen",
+      "episodes": 0,
+      "total": 12
+    },
+    {
       "title": "One Piece",
       "url": "https://myanimelist.net/anime/21/One_Piece",
       "episodes": 1107,
@@ -193,6 +199,12 @@
       "total": 12
     },
     {
+      "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "url": "https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken",
+      "episodes": 12,
+      "total": 0
+    },
+    {
       "title": "Tsue to Tsurugi no Wistoria",
       "url": "https://myanimelist.net/anime/58059/Tsue_to_Tsurugi_no_Wistoria",
       "episodes": 0,
@@ -213,24 +225,24 @@
   ],
   "activity": [
     {
-      "title": "Akira",
-      "url": "https://myanimelist.net/anime/47/Akira",
-      "status": "Completed 1 /1 · Scored 6"
+      "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen",
+      "url": "https://myanimelist.net/anime/55813/Mashle__Shinkakusha_Kouho_Senbatsu_Shiken-hen",
+      "status": "Watching -/12 · Scored -"
     },
     {
-      "title": "Paprika",
-      "url": "https://myanimelist.net/anime/1943/Paprika",
-      "status": "Completed 1 /1 · Scored 8"
+      "title": "Mashle",
+      "url": "https://myanimelist.net/anime/52211/Mashle",
+      "status": "Completed 12 /12 · Scored 7"
     },
     {
-      "title": "Kusuriya no Hitorigoto",
-      "url": "https://myanimelist.net/anime/54492/Kusuriya_no_Hitorigoto",
-      "status": "Plan to Watch · Scored -"
+      "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "url": "https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken",
+      "status": "Watching 12 /? · Scored 10"
     },
     {
       "title": "One Piece",
       "url": "https://myanimelist.net/manga/13/One_Piece",
-      "status": "Completed 1117 /? · Scored 10"
+      "status": "Completed 1201 /? · Scored 10"
     },
     {
       "title": "Solo Leveling",
